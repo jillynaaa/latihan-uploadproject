@@ -1,0 +1,78 @@
+body {
+    font-family: "Playwrite DE SAS", cursive;
+    background-color: #1b1b1b;
+    color: #ffd6f0;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1,
+h2 {
+    color: #ffaadf;
+    text-shadow: 0 0 8px #ff7bc1;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+    background-color: #ff69b4;
+    padding: 8px 15px;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(255, 105, 180, 0.6);
+}
+
+a:hover {
+    background-color: #ff1493;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ff66cc;
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(255, 192, 203, 0.2);
+    background-color: #2b2b2b;
+}
+
+th {
+    background-color: #ff69b4;
+    color: #fff;
+    padding: 12px;
+    text-transform: uppercase;
+}
+
+td {
+    background-color: #1f1f1f;
+    color: #ffd6f0;
+    padding: 10px;
+}
+
+tr:nth-child(even) td {
+    background-color: #262626;
+}
+
+tr:hover td {
+    background-color: #ffb6c1;
+    color: #1b1b1b;
+    transition: 0.3s;
+}
+
+td a {
+    background-color: #ff85c1;
+    color: #1b1b1b;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px #ff66b2;
+}
+
+td a:hover {
+    background-color: #ff4da6;
+    color: white;
+}
